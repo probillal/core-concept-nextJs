@@ -12,6 +12,9 @@ const Navbar = () => {
       <li>
         <Link href="/About/developer">Developer</Link>
       </li>
+      <li>
+        <Link href="/blogs">Blogs</Link>
+      </li>
     </>
   );
   return (
