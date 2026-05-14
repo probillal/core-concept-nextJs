@@ -28,6 +28,9 @@ const DashboardLayout = ({ children }) => {
           <li>
             <Link href="/dashboard/profile">Profile</Link>
           </li>
+          <li>
+            <Link href="/users">Users</Link>
+          </li>
         </ul>
       </div>
     </div>
