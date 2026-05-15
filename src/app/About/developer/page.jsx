@@ -1,3 +1,7 @@
+export const metadata = {
+  title: "Developers",
+  description: "Information about our development team",
+};
 const DevelopersPage = () => {
   return (
     <div>
