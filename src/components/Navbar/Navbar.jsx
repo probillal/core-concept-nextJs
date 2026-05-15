@@ -1,22 +1,57 @@
+"use client";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 const Navbar = () => {
+  const pathName = usePathname();
+  console.log(pathName);
+
   const links = (
     <>
       <li>
-        <Link href="/About">About</Link>
+        <Link className={pathName === "/" ? "text-blue-600" : ""} href="/">
+          Home
+        </Link>
       </li>
       <li>
-        <Link href="/contact">contact</Link>
+        <Link
+          className={pathName === "/About" ? "text-blue-600" : ""}
+          href="/About"
+        >
+          About
+        </Link>
       </li>
       <li>
-        <Link href="/About/developer">Developer</Link>
+        <Link
+          className={pathName === "/contact" ? "text-blue-600" : ""}
+          href="/contact"
+        >
+          contact
+        </Link>
       </li>
       <li>
-        <Link href="/blogs">Blogs</Link>
+        <Link
+          className={pathName === "/About/developer" ? "text-blue-600" : ""}
+          href="/About/developer"
+        >
+          Developer
+        </Link>
       </li>
       <li>
-        <Link href="/dashboard">Dashboard</Link>
+        <Link
+          className={pathName === "/blogs" ? "text-blue-600" : ""}
+          href="/blogs"
+        >
+          Blogs
+        </Link>
+      </li>
+      <li>
+        <Link
+          className={pathName === "/dashboard" ? "text-blue-600" : ""}
+          href="/dashboard"
+        >
+          Dashboard
+        </Link>
       </li>
     </>
   );
